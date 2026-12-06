@@ -107,13 +107,12 @@ The supplied dashboard displays the following headline metrics:
 
 | KPI | Value |
 |---|---:|
-| Total Employees | 241 |
+| Total Employees | 276 |
 | Total Salary | 19.19M |
 | Total FTE | 246.50 |
 | Average Salary | 69.51K |
-| Male Employees | 49.38% |
-| Female Employees | 50.62% |
-| FTE Gap | -5.50 |
+| Male Employees | 49.64% |
+| Female Employees | 50.36% |
 
 *Values are taken from the supplied dashboard PDF. Currency and salary units are not specified in the available dashboard.*
 
@@ -168,11 +167,11 @@ Focuses on salary distribution and compensation-related analysis.
 
 Based on the dashboard:
 
-- The organization has 242 employees.
-- Accounting has the highest department headcount, with 25 employees.
-- India has the highest location-wise headcount, with 73 employees.
-- Permanent employees represent 66.53% of the workforce.
-- Female employees represent 50.41% of the workforce, while male employees represent 49.17%.
+- The organization has 276 employees.
+- Product Management has the highest department headcount, with 30 employees.
+- India has the highest location-wise headcount, with 83 employees.
+- Permanent employees represent 65.94% of the workforce.
+- Female employees represent 50.36% of the workforce, while male employees represent 49.64%.
 - Training has the highest department-wise average salary, approximately 82K.
 - India has the highest location-wise salary cost at 5.60M.
 - Total male salary is 9.54M, compared with 9.65M for female employees.
@@ -230,7 +229,6 @@ employee-analytics-powerbi/
 ├── README.md
 ├── Dashboard/
 ├── PowerBI/
-├── Documentation/
 ├── Screenshots/
 └── Dataset/
 ```
@@ -241,7 +239,7 @@ employee-analytics-powerbi/
 
 **Domain:** Human Resource Analytics
 
-**Technology:** Microsoft Power BI
+**Technology:** Microsoft Power BI, Power Query
 
 **Project Type:** Data Analytics & Business Intelligence
 
