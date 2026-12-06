@@ -206,7 +206,6 @@ These recommendations indicate areas for further analysis rather than confirmed 
 | File | Description |
 |---|---|
 | [Power BI Dashboard (.pbix)](./Employee%20Analytics%20Dashboard.pbix) | Download the editable Power BI project |
-| [Employee Insights Report (.pdf)](./Employee_Insights_Report_.pdf) | View the project analysis and insights |
 | [Employee Dataset (.xlsx)](./Employees%20Data.xlsx) | Download the Excel dataset |
 
 
@@ -244,5 +243,6 @@ employee-analytics-powerbi/
 **Project Type:** Data Analytics & Business Intelligence
 
 **Purpose:** Data Analyst Portfolio Project
+
 Author
 Jisu Paul
